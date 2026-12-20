@@ -1,6 +1,6 @@
 package {
     name = "nn_optim"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1705 K 参数更新器 (科学计算与智能 / 神经网络)"
