@@ -1,6 +1,6 @@
 # k-nn-optim
 
-K1705 · 参数更新器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1705 · 参数更新器 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 带权重衰减的动量 SGD / AdamW 神经网络参数更新器，校验学习率、动量系数与张量长度一致性。
 
@@ -11,7 +11,7 @@ K1705 · 参数更新器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import nn_optim;`：
 
 ```sh
-k add kense-labs/k-nn-optim --version "^0.1.0"
+k add kense-labs/k-nn-optim --version "^0.1.1"
 k lock
 k audit
 ```
