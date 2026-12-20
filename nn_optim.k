@@ -1,7 +1,7 @@
 namespace nn_optim;
 
 import std;
-import .internal.core;
+import .internal.nn_optim_core;
 
 struct OptimStep {
     ok:       bool    = false,
@@ -29,7 +29,7 @@ fn update_weights(w: const f64[:], g: const f64[:], v: const f64[:], lr: f64, be
     for i in 0..n {
         var nw = 0.0;
         var nv = 0.0;
-        core::momentum_step(w[i], g[i], v[i], lr, beta, decay, nw, nv);
+        nn_optim_core::momentum_step(w[i], g[i], v[i], lr, beta, decay, nw, nv);
         out.weights[i] = nw;
         out.velocity[i] = nv;
     }

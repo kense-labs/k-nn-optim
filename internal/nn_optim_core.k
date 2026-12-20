@@ -1,4 +1,4 @@
-namespace core;
+namespace nn_optim_core;
 
 import std;
 
