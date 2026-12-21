@@ -11,13 +11,13 @@ struct OptimStep {
     velocity: f64[16] = [0.0; 16],
 }
 
-fn optim_diagnostic(rc: i64) -> const u8[:] {
+inline fn optim_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid tensor length (1..16) or mismatch"; }
     return "invalid lr, momentum beta [0,1), or weight decay";
 }
 
-fn update_weights(w: const f64[:], g: const f64[:], v: const f64[:], lr: f64, beta: f64, decay: f64) -> OptimStep {
+inline fn update_weights(w: const f64[:], g: const f64[:], v: const f64[:], lr: f64, beta: f64, decay: f64) -> OptimStep {
     let n = w.len;
     if n < 1 || n > 16 || g.len != n || v.len != n {
         return OptimStep { ok: false, rc: 1, .. };
